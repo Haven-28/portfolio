@@ -1,92 +1,141 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
-  accentColor: "#1d4ed8",
+  name: "신희연",
+  title: "콘텐츠로 사람을 연결하는 마케터",
+  description: "콘텐츠 마케터 신희연의 포트폴리오",
+  accentColor: "#FE7949",
   social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
+    email: "0228heeyeon@naver.com",
+    linkedin: "",
+    instagram: "https://www.instagram.com/siniyeoni",
+    github: "https://github.com/Haven-28",
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "콘텐츠로 사람을 연결하는 마케터 신희연입니다. 공공기관 SNS, 해외 K-푸드 마켓, 대학 굿즈몰, 맥주 브랜드까지 서로 다른 현장에서 '누가, 어디서 콘텐츠를 만나는가'를 먼저 묻고 채널과 메시지를 설계해 왔습니다. 광주관광공사 공식 인스타그램의 콘텐츠 상호작용을 2배로 끌어올렸고, 미국 로컬 소비자 대상 K-컬처 릴스로 계정 조회수 11.7만 회를 만들었습니다. 기획부터 촬영·편집·디자인·운영까지 직접 해내며, 숫자로 확인하고 다시 고치는 마케터가 되고자 합니다.",
+  skills: [
+    "콘텐츠 기획",
+    "SNS 채널 운영",
+    "숏폼·영상 편집",
+    "블로그 마케팅",
+    "오프라인 프로모션",
+    "데이터 기반 리포트",
+    "Adobe Photoshop",
+    "MS Office",
+    "AX (AI 활용)",
+  ],
   projects: [
     {
-      name: "AI Dev Roundup Newsletter",
+      name: "광주관광공사 공식 SNS 채널 운영",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "리뉴얼로 정체성이 흔들리던 공공 채널을 정보성과 오락성이 공존하는 채널로 재정립. 광주 캐릭터 콘텐츠와 플랫폼별 역할 분담으로 콘텐츠 상호작용 지수 2배(1.5만→3만), 인스타그램 팔로워 +4,000명, 이색 디저트 블로그 글 누적 9,095회 조회.",
+      skills: ["SNS 운영", "블로그", "디자인"],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "Chicago Food Corp. K-IP 연계 SNS",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "<케이팝 데몬 헌터스> 연계 제품의 하루 완판을 장기 팬덤으로 잇기 위해 미국 로컬 소비자 대상 K-컬처 콘텐츠 약 80건을 기획·제작. 계정 조회수 11.7만 회, 조회의 43.7%가 비팔로워에게서 발생.",
+      skills: ["릴스", "K-콘텐츠", "해외 마케팅"],
     },
     {
-      name: "ExtensionKit",
+      name: "건국대학교 공식 굿즈몰 '쿠몰'",
       description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "코로나19로 끊긴 학생 접점을 에브리타임·학과 단톡방 중심으로 재설계하고, 42개 학과 학생회에 직접 연락해 굿즈 코디 콘텐츠를 배포. 홍보 이전 대비 매출 5배 성장.",
+      skills: ["채널 설계", "커뮤니티", "CS"],
+    },
+    {
+      name: "학과 유튜브 '문콘튜브'",
+      description:
+        "신생학과의 낮은 인지도를 입시생 눈높이의 재학생 Q&A 영상으로 해결. 4년간 팀 업로드 70편 이상, 대표 영상 [콘터뷰] 기획·촬영·출연·편집 참여로 조회수 1.2만 회.",
+      skills: ["유튜브", "영상 기획", "편집"],
+    },
+    {
+      name: "오비맥주 한맥 '부드러움' 콘텐츠",
+      description:
+        "소비자 30명 인터뷰와 주간 트렌드 리포트로 '부드러움' 키워드를 도출해, 때껄룩 X 한맥 협업 플레이리스트(조회수 7만 회 이상)와 '부드러운 회식' 팝업 굿즈로 실현.",
+      skills: ["소비자 인터뷰", "트렌드 리포트", "브랜드 협업"],
+    },
+    {
+      name: "2024 전국체전 홍보부스 (오프라인)",
+      description:
+        "2025 세계양궁선수권대회 홍보를 위해 활쏘기 체험과 QR 팔로우 이벤트를 결합. 이틀간 부스 참여객 500명 이상, 인스타그램 팔로워 +20%.",
+      skills: ["오프라인 이벤트", "O2O"],
+    },
+    {
+      name: "맛집 리뷰 챌린지 '광주의 美味를 찾아라!' (오프라인)",
+      description:
+        "용역사 홍보 부진으로 모객이 어려운 상황에서 광주 여행·맛집 블로거 300곳을 직접 섭외해 목표 대비 116% 달성.",
+      skills: ["블로거 섭외", "챌린지 운영"],
+    },
+    {
+      name: "다크 투어리즘 여행상품 '5월 시네로드' (오프라인)",
+      description:
+        "초기 회차의 부정적 피드백을 현장 동행과 참여자 설문으로 분석해 일정을 개선. 메시지 전달률 72%, 2달간 140명 모객.",
+      skills: ["설문 분석", "상품 개선"],
+    },
+    {
+      name: "개인 유튜브 '시니여니의 오메오메'",
+      description:
+        "가족의 시골 일상 채널에서 '시골 강아지' 소재를 발굴해 시리즈로 전환한 1인 프로젝트. 초기 평균 조회수 약 635회에서 소재 전환 후 첫 영상 7.9만 회(약 125배), 노출 123만 회, 클릭률 5.4%.",
+      skills: ["1인 크리에이터", "기획·촬영·편집"],
     },
   ],
   experience: [
     {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
+      company: "한국콘텐츠진흥원",
+      title: "콘텐츠IP전략팀 인턴",
+      dateRange: "2026.06 - 2026.09",
+      bullets: ["한국콘텐츠진흥원 우수인턴 선발 (2026.09)"],
+    },
+    {
+      company: "Chicago Food Corp.",
+      title: "Sales & Design 인턴",
+      dateRange: "2025.01 - 2026.01",
       bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
+        "K-콘텐츠 연계 SNS 콘텐츠 약 80건 기획·제작",
+        "계정 조회수 11.7만 회, 비팔로워 조회 비중 43.7%",
       ],
     },
     {
-      company: "Startup Inc",
-      title: "Full Stack Developer",
-      dateRange: "Jun 2020 - Dec 2021",
+      company: "광주광역시관광공사",
+      title: "관광진흥팀 PM",
+      dateRange: "2024.03 - 2024.11",
       bullets: [
-        "Built and launched MVP product from scratch using React and Node.js",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Collaborated with product team to define technical requirements",
+        "공식 SNS 채널 운영: 콘텐츠 상호작용 지수 2배, 팔로워 +4,000명",
+        "전국체전 홍보부스, 맛집 리뷰 챌린지, '5월 시네로드' 여행상품 운영",
+        "배너·포스터 직접 디자인으로 용역비 절감",
       ],
     },
     {
-      company: "Digital Agency",
-      title: "Frontend Developer",
-      dateRange: "Aug 2018 - May 2020",
+      company: "오비맥주",
+      title: "National Brands팀 인턴",
+      dateRange: "2022.09 - 2022.12",
       bullets: [
-        "Developed responsive web applications for 20+ clients",
-        "Improved site performance scores by 35% on average",
-        "Introduced modern JavaScript frameworks to legacy codebases",
+        "주간 트렌드 리포트 사내 발행, '응용방안 제안'란 도입",
+        "때껄룩 X 한맥 협업 플레이리스트 아이디어 실현 (7만 회 이상)",
       ],
+    },
+    {
+      company: "솔리다리테주식회사",
+      title: "CS/홍보 파트타임",
+      dateRange: "2021.03 - 2021.07",
+      bullets: ["고객 응대 및 홍보 업무 지원"],
     },
   ],
   education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
+      school: "건국대학교",
+      degree: "문화콘텐츠학과 학사",
+      dateRange: "졸업 2024.02",
       achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
+        "교내 실감콘텐츠기획공모전 1위 (2023.12)",
+        "엔터테인먼트 산업 연합 동아리 '엥크레' (2021.12 - 2023.05)",
+        "학과 영상 제작 동아리 '문콘튜브' (2020.09 - 2023.08)",
       ],
     },
     {
-      school: "Online Platform",
-      degree: "Full Stack Development Certificate",
-      dateRange: "2019",
-      achievements: [
-        "Completed 500+ hours of coursework",
-        "Built 10+ portfolio projects",
-        "Specialized in React and Node.js",
-      ],
+      school: "CJ올리브네트웍스",
+      degree: "AX 부트캠프 2기",
+      dateRange: "2026.11 - 2027.01",
+      achievements: ["AI 활용(AX) 실무 교육 과정"],
     },
   ],
 };

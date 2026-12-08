@@ -19,7 +19,8 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
           {siteConfig.title}
         </p>
         <div class="flex gap-x-6">
-          <a
+          {siteConfig.social.email && (
+<a
             href={`mailto:${siteConfig.social.email}`}
             aria-label="Email"
             class="text-gray-600 transition-colors duration-300 hover:text-[var(--accent-color)]"
@@ -44,7 +45,9 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               <path d="M3 7l9 6l9 -6"></path>
             </svg>
           </a>
-          <a
+)}
+          {siteConfig.social.linkedin && (
+<a
             href={siteConfig.social.linkedin}
             target="_blank"
             rel="noopener noreferrer"
@@ -70,11 +73,13 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               ></path></svg
             >
           </a>
-          <a
-            href={siteConfig.social.twitter}
+)}
+          {siteConfig.social.instagram && (
+<a
+            href={siteConfig.social.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Twitter"
+            aria-label="Instagram"
             class="text-gray-600 transition-colors duration-300 hover:text-[var(--accent-color)]"
             style={`--accent-color: ${siteConfig.accentColor}`}
           >
@@ -89,12 +94,12 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               stroke-linecap="round"
               stroke-linejoin="round"
               class="h-6 w-6"
-              ><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path
-                d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path
-                d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg
+              ><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M4 8a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4z" /><path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /><path d="M16.5 7.5v.01" /></svg
             >
           </a>
-          <a
+)}
+          {siteConfig.social.github && (
+<a
             href={siteConfig.social.github}
             target="_blank"
             rel="noopener noreferrer"
@@ -118,6 +123,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               ></path></svg
             >
           </a>
+)}
         </div>
       </div>
 
