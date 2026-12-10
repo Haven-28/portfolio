@@ -1,0 +1,45 @@
+---
+import { siteConfig } from "../../config";
+
+const links = [
+  { href: "#about", label: "About", show: true },
+  { href: "#projects", label: "Projects", show: siteConfig.projects?.length > 0 },
+  { href: "#experience", label: "Experience", show: siteConfig.experience?.length > 0 },
+  { href: "#education", label: "Education", show: siteConfig.education?.length > 0 },
+].filter((l) => l.show);
+---
+
+<header
+  id="header"
+  class="fixed top-0 left-0 right-0 z-50 border-b border-transparent bg-white/90 backdrop-blur-md transition-colors duration-300"
+>
+  <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between px-6 lg:px-8">
+    <a href="#hero" class="text-lg font-bold tracking-tight text-grey-900">
+      {siteConfig.name}<span class="text-toss-blue">.</span>
+    </a>
+    <ul class="hidden items-center gap-1 md:flex">
+      {
+        links.map((l) => (
+          <li>
+            <a
+              href={l.href}
+              class="rounded-lg px-3 py-2 text-[15px] font-medium text-grey-700 transition-colors hover:bg-grey-100 hover:text-grey-900"
+            >
+              {l.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+</header>
+
+<script>
+  const header = document.getElementById("header");
+  const onScroll = () => {
+    header?.classList.toggle("border-grey-200", window.scrollY > 8);
+    header?.classList.toggle("border-transparent", window.scrollY <= 8);
+  };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+</script>

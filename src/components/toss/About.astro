@@ -1,0 +1,26 @@
+---
+import { siteConfig } from "../../config";
+---
+
+<section id="about" class="scroll-mt-16 bg-white">
+  <div class="mx-auto max-w-6xl px-6 py-24 md:py-32 lg:px-8">
+    <p class="text-base font-semibold text-toss-blue sm:text-lg">About Me</p>
+    <h2 class="mt-3 text-3xl font-bold leading-snug tracking-[-0.03em] text-grey-900 sm:text-4xl md:text-5xl">
+      저는 이런 마케터예요
+    </h2>
+
+    <p class="mt-10 max-w-4xl text-lg leading-[1.8] text-grey-700 sm:text-xl">
+      {siteConfig.aboutMe}
+    </p>
+
+    <div class="mt-12 flex flex-wrap gap-2">
+      {
+        siteConfig.skills.map((skill) => (
+          <span class="rounded-full bg-toss-blue-light px-4 py-2 text-[15px] font-semibold text-toss-blue-dark sm:text-base">
+            {skill}
+          </span>
+        ))
+      }
+    </div>
+  </div>
+</section>
