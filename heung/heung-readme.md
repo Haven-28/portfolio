@@ -14,16 +14,32 @@ ep1~ep5를 만들며 반복된 문제(길이 재작업, 자막·댓글 싱크 �
 /heung          # 인자 없이: 지금 어디까지 했는지 점검하고 다음 단계 제안
 ```
 
-### 설치
-1. Claude Code에서 `~/.claude/skills/heung/SKILL.md`를 만들고, 아래 2~5장의 내용을 자기 채널에 맞게 옮겨 적습니다.
-2. 채널 폴더를 하나 정합니다 (예: `흥얼매거진/`). 에피소드는 `epN_<소재>/`, 리서치는 `research/`.
-3. 필요한 도구
-   | 용도 | 도구 |
-   |---|---|
-   | 브라우징(쓰레드·X·인스타·유튜브) | 로그인 세션을 쓸 수 있는 에이전트 브라우저 (여기서는 `ego-browser` 스킬) |
-   | 영상·음원 받기 | `yt-dlp` (Python 3.10+ 권장) + ffmpeg |
-   | 편집 | CapCut 데스크톱 (draft JSON을 직접 조립) |
-   | 댓글 자동 DM (선택) | ManyChat |
+### 설치 (새 맥·새 사용자, 한 번만)
+```bash
+git clone https://github.com/Haven-28/portfolio.git
+cd portfolio/heung
+bash install.sh "/원하는/채널/작업폴더"   # 폴더는 빼도 됨 → 첫 실행 때 Claude가 물어봄
+```
+- `~/.claude/skills/heung`이 이 폴더의 `skills/heung/`에 연결됩니다 (기존 폴더는 `~/.claude/skill-backups/`로 백업).
+- 그다음 Claude Code에서 바로 **`/heung 리서치`**. 스킬이 매 단계 시작 전에 `scripts/setup.sh`로 환경을 자동 점검·준비합니다.
+- 업데이트는 `git pull`만 하면 됩니다 (연결 방식).
+
+| 자동 세팅 (`skills/heung/scripts/setup.sh`) | 내용 |
+|---|---|
+| 개인 설정 | `config.local.env` 생성 — 채널 폴더, ManyChat 주소 (깃에 안 올라감) |
+| 채널 폴더 | `research/` 준비, 마지막 에피소드 번호 확인. 비어 있으면 Claude가 물어보고 저장 |
+| 브라우저 | `ego-browser` 확인 (없으면 설치 안내, 쓰레드·X 로그인은 사람이) |
+| 제작용 (`setup.sh media`) | Python 3.10+ 전용 환경에 yt-dlp·certifi·ffmpeg(imageio-ffmpeg)·Pillow 설치, 폰트·CapCut 확인 |
+
+| 폴더 구성 | |
+|---|---|
+| `install.sh` | 스킬 연결 + 첫 점검 |
+| `skills/heung/SKILL.md` | 스킬 본문 (Claude가 읽는 워크플로) |
+| `skills/heung/scripts/` | `setup.sh` 자동 세팅 · `yt_get.sh` 승인된 공식 영상 받기 · `build_comments.py` 댓글 카드 PNG |
+| `skills/heung/assets/` | 댓글 카드 아이콘 |
+| `skills/heung/config.example.env` | 개인 설정 견본 |
+
+필요한 것: macOS, Claude Code, `ego-browser`(로그인 세션을 쓰는 에이전트 브라우저), 제작 단계는 Python 3.10+(python.org)·CapCut·Pretendard/Noto Sans KR 폰트. 댓글 자동 DM은 선택(ManyChat).
 
 ---
 
@@ -139,10 +155,10 @@ TTS는 기본으로 넣지 않습니다. **배포용 연애 유형 프롬프트�
 |---|---|---|
 | 상단 작은 줄 | Pretendard-Medium 11, 민트 `#53FFB9` | 0.631 |
 | 상단 큰 줄 (2줄) | Pretendard-ExtraBold 15.5, 흰색 | 0.467 |
-| 영상 (16:9) | scale 0.8 | -0.466 |
+| 영상 (16:9, 1920×1080) | scale 1.0, 가로 꽉 참 | 0 (가운데) |
 | 하단 자막 | Pretendard-ExtraBold 8, 흰색, 테두리 0.032, 폭 0.85 | -0.2625 |
 | 출처 | `출처 · 채널명`, Pretendard-Medium 6, `#ABABAB` | -0.358 |
-| 댓글 카드 | 회색 둥근 박스 PNG | 출처 아래 |
+| 댓글 카드 | 회색 둥근 박스 PNG, scale 0.8 | -0.466 (한 줄 늘 때마다 약 -0.019) |
 
 - 곡 소개 자막: `♪ 가수 - 곡명` + 다음 줄 포인트 한 줄.
 - 앨범 커버만 있는 곡은 커버를 영상 자리에 두고 느린 확대.

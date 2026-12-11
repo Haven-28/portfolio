@@ -1,0 +1,5 @@
+skills/heung/config.local.env
+.venv/
+__pycache__/
+._*
+.DS_Store
