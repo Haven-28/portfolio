@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "신희연",
   title: "콘텐츠로 사람을 연결하는 마케터",
   description: "콘텐츠 마케터 신희연의 포트폴리오",
-  accentColor: "#FE7949",
+  accentColor: "#111827",
   social: {
     email: "0228heeyeon@naver.com",
     linkedin: "",
@@ -62,7 +62,7 @@ export const siteConfig = {
     {
       name: "맛집 리뷰 챌린지 '광주의 美味를 찾아라!' (오프라인)",
       description:
-        "용역사 홍보 부진으로 모객이 어려운 상황에서 광주 여행·맛집 블로거 300곳을 직접 섭외해 목표 대비 116% 달성.",
+        "용역사 홍보 부진으로 모객이 어려운 상황에서 광주 여행·맛집 블로거 300곳을 직접 섭외해 전년도 대비 116% 달성.",
       skills: ["블로거 섭외", "챌린지 운영"],
     },
     {

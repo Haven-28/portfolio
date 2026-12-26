@@ -41,7 +41,7 @@ The project follows a component-based architecture with all customization centra
 - The site uses Tailwind CSS v4 with the Vite plugin configuration
 - No linting or testing framework is currently configured
 - All components are in `.astro` format (not React/Vue/etc)
-- The project uses IBM Plex Mono font loaded from Google Fonts
+- The project uses the Pretendard Variable font loaded from jsDelivr
 - Social links in the config are all optional and will conditionally render
 
 ## Working with Components
@@ -49,7 +49,7 @@ The project follows a component-based architecture with all customization centra
 When modifying components:
 1. Components read directly from the imported `siteConfig` object
 2. Use Tailwind utility classes for styling
-3. Maintain the existing monospace font aesthetic
+3. Use Pretendard for all text, and keep the default edition free of brand colors
 4. Use Tabler Icons for consistency with existing icons
 
 ## Configuration Structure

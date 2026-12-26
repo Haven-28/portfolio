@@ -19,7 +19,7 @@ This is a modern portfolio template built with Astro and Tailwind CSS v4. The pr
 
 ### Styling
 - Use Tailwind CSS utility classes exclusively
-- Maintain the monospace font aesthetic (IBM Plex Mono)
+- Use Pretendard for all text, and keep the default edition free of brand colors
 - Follow the existing spacing and layout patterns
 - Use the accent color from config for themed elements
 
